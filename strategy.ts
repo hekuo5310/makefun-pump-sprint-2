@@ -31,7 +31,7 @@ const STOP_LOSS_MULTIPLE = 0.92;
 const TRAIL_ARM_MULTIPLE = 1.12;
 const TRAIL_PULLBACK = 0.9;
 const MAX_HOLD_SLOTS = 120;
-const FLOW_EXIT_SOL = -0.4;
+const FLOW_EXIT_SOL = -0.35;
 
 type CoinStats = {
   bornAtSlot: number | null;
